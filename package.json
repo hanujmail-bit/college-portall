@@ -1,0 +1,13 @@
+{
+  "name": "college-portal",
+  "version": "1.0.0",
+  "description": "Full-stack college ERP style portal with login, dashboard and exam results",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
